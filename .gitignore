@@ -1,0 +1,20 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+
+# User data. These files can contain private bookmarks, tweet IDs, tags, and exports.
+bookmarks.sqlite
+app/bookmarks.json
+data/processed/
+data/exports/
+data/overrides/*.json
+data/runtime/
+data/raw/*.json
+
+# Keep the synthetic demo capture in the template.
+!data/raw/sample_bookmarks.json
+
+# Local scratch files.
+.env
+.venv/
+node_modules/

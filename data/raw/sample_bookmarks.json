@@ -1,0 +1,82 @@
+{
+  "source": "browser_dom_console",
+  "captured_at": "2026-05-31T00:00:00+00:00",
+  "records": [
+    {
+      "tweet_id": "1000000000000000001",
+      "canonical_url": "https://x.com/example_builder/status/1000000000000000001",
+      "author_display_name": "Example Builder",
+      "author_handle": "example_builder",
+      "author_profile_url": "https://x.com/example_builder",
+      "tweet_text": "A practical checklist for turning a personal browser workflow into a local-first archive: save raw data, normalize it, keep edits separate, and make export formats boring.",
+      "tweet_created_at": "2026-05-20T14:25:00+00:00",
+      "bookmark_collected_at": "2026-05-21T09:10:00+00:00",
+      "bookmark_source": "sample_data",
+      "media_type": "none",
+      "media_items": [],
+      "outbound_urls": [
+        "https://example.com/archive-checklist"
+      ],
+      "quoted_tweet_url": "",
+      "quoted_tweet_text": "",
+      "is_thread_candidate": false,
+      "language": "en",
+      "extraction_confidence": "high",
+      "extraction_notes": "Synthetic sample record included for demo purposes.",
+      "availability": "sample"
+    },
+    {
+      "tweet_id": "1000000000000000002",
+      "canonical_url": "https://x.com/data_gardener/status/1000000000000000002",
+      "author_display_name": "Data Gardener",
+      "author_handle": "data_gardener",
+      "author_profile_url": "https://x.com/data_gardener",
+      "tweet_text": "Tiny local databases are underrated. A SQLite file, a searchable UI, CSV/JSON exports, and clear rebuild steps are enough for a lot of personal knowledge projects.",
+      "tweet_created_at": "2026-05-18T18:02:00+00:00",
+      "bookmark_collected_at": "2026-05-19T11:45:00+00:00",
+      "bookmark_source": "sample_data",
+      "media_type": "image",
+      "media_items": [
+        {
+          "type": "image",
+          "url": "https://placehold.co/1200x700/png?text=Local+Archive",
+          "preview_url": "https://placehold.co/1200x700/png?text=Local+Archive",
+          "alt_text": "Placeholder image reading Local Archive"
+        }
+      ],
+      "outbound_urls": [],
+      "quoted_tweet_url": "",
+      "quoted_tweet_text": "",
+      "is_thread_candidate": false,
+      "language": "en",
+      "extraction_confidence": "high",
+      "extraction_notes": "Synthetic sample record included for demo purposes.",
+      "availability": "sample"
+    },
+    {
+      "tweet_id": "1000000000000000003",
+      "canonical_url": "https://x.com/research_notes/status/1000000000000000003",
+      "author_display_name": "Research Notes",
+      "author_handle": "research_notes",
+      "author_profile_url": "https://x.com/research_notes",
+      "tweet_text": "When exporting bookmarks, keep user edits in a separate overrides file. That way a new capture can refresh the archive without wiping hand-added tags.",
+      "tweet_created_at": "2026-05-16T07:38:00+00:00",
+      "bookmark_collected_at": "2026-05-17T15:12:00+00:00",
+      "bookmark_source": "sample_data",
+      "media_type": "none",
+      "media_items": [],
+      "outbound_urls": [
+        "https://example.com/notes"
+      ],
+      "quoted_tweet_url": "https://x.com/example_builder/status/1000000000000000001",
+      "quoted_tweet_text": "A practical checklist for turning a personal browser workflow into a local-first archive.",
+      "quoted_author_handle": "example_builder",
+      "quoted_author_display_name": "Example Builder",
+      "is_thread_candidate": true,
+      "language": "en",
+      "extraction_confidence": "high",
+      "extraction_notes": "Synthetic sample record included for demo purposes.",
+      "availability": "sample"
+    }
+  ]
+}

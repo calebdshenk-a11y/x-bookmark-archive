@@ -1,0 +1,181 @@
+{
+  "generated_at": "2026-05-31T15:59:23.323595+00:00",
+  "count": 3,
+  "tags": [
+    "miscellaneous",
+    "personal reference",
+    "tools / productivity"
+  ],
+  "authors": [
+    {
+      "handle": "data_gardener",
+      "display_name": "Data Gardener",
+      "count": 1
+    },
+    {
+      "handle": "example_builder",
+      "display_name": "Example Builder",
+      "count": 1
+    },
+    {
+      "handle": "research_notes",
+      "display_name": "Research Notes",
+      "count": 1
+    }
+  ],
+  "bookmarks": [
+    {
+      "bookmark_id": "",
+      "tweet_id": "1000000000000000001",
+      "status_id": "1000000000000000001",
+      "canonical_url": "https://x.com/example_builder/status/1000000000000000001",
+      "author_display_name": "Example Builder",
+      "author_handle": "example_builder",
+      "author_profile_url": "https://x.com/example_builder",
+      "tweet_text": "A practical checklist for turning a personal browser workflow into a local-first archive: save raw data, normalize it, keep edits separate, and make export formats boring.",
+      "tweet_created_at": "2026-05-20T14:25:00+00:00",
+      "bookmark_collected_at": "2026-05-21T09:10:00+00:00",
+      "bookmark_source": "sample_data",
+      "media_type": "none",
+      "media_items": [],
+      "outbound_urls": [
+        "https://example.com/archive-checklist"
+      ],
+      "quoted_tweet_url": "",
+      "quoted_tweet_text": "",
+      "quoted_author_handle": "",
+      "quoted_author_display_name": "",
+      "reply_to_url": "",
+      "is_thread_candidate": false,
+      "language": "en",
+      "raw_json_path": "data/raw/sample_bookmarks.json",
+      "raw_html_path": "",
+      "extraction_confidence": "high",
+      "extraction_notes": "Synthetic sample record included for demo purposes.",
+      "availability": "sample",
+      "raw_ref": "data/raw/sample_bookmarks.json",
+      "raw_refs": [
+        "data/raw/sample_bookmarks.json"
+      ],
+      "created_at": "2026-05-31T15:59:22.418023+00:00",
+      "updated_at": "2026-05-31T15:59:22.603988+00:00",
+      "short_summary": "A practical checklist for turning a personal browser workflow into a local-first archive: save raw data, normalize it, keep edits separate, and make export formats boring.",
+      "summary": "A practical checklist for turning a personal browser workflow into a local-first archive: save raw data, normalize it, keep edits separate, and make export formats boring.",
+      "topic_tags": [
+        "personal reference",
+        "tools / productivity"
+      ],
+      "people_mentioned": [],
+      "organizations_mentioned": [],
+      "places_mentioned": [],
+      "why_saved_guess": "Likely saved for personal reference reference.",
+      "reading_priority": "medium",
+      "content_type": "essay",
+      "author_category": "",
+      "archived_snapshot_path": ""
+    },
+    {
+      "bookmark_id": "",
+      "tweet_id": "1000000000000000002",
+      "status_id": "1000000000000000002",
+      "canonical_url": "https://x.com/data_gardener/status/1000000000000000002",
+      "author_display_name": "Data Gardener",
+      "author_handle": "data_gardener",
+      "author_profile_url": "https://x.com/data_gardener",
+      "tweet_text": "Tiny local databases are underrated. A SQLite file, a searchable UI, CSV/JSON exports, and clear rebuild steps are enough for a lot of personal knowledge projects.",
+      "tweet_created_at": "2026-05-18T18:02:00+00:00",
+      "bookmark_collected_at": "2026-05-19T11:45:00+00:00",
+      "bookmark_source": "sample_data",
+      "media_type": "image",
+      "media_items": [
+        {
+          "type": "image",
+          "url": "https://placehold.co/1200x700/png?text=Local+Archive",
+          "preview_url": "https://placehold.co/1200x700/png?text=Local+Archive",
+          "alt_text": "Placeholder image reading Local Archive"
+        }
+      ],
+      "outbound_urls": [],
+      "quoted_tweet_url": "",
+      "quoted_tweet_text": "",
+      "quoted_author_handle": "",
+      "quoted_author_display_name": "",
+      "reply_to_url": "",
+      "is_thread_candidate": false,
+      "language": "en",
+      "raw_json_path": "data/raw/sample_bookmarks.json",
+      "raw_html_path": "",
+      "extraction_confidence": "high",
+      "extraction_notes": "Synthetic sample record included for demo purposes.",
+      "availability": "sample",
+      "raw_ref": "data/raw/sample_bookmarks.json",
+      "raw_refs": [
+        "data/raw/sample_bookmarks.json"
+      ],
+      "created_at": "2026-05-31T15:59:22.419042+00:00",
+      "updated_at": "2026-05-31T15:59:22.607249+00:00",
+      "short_summary": "Tiny local databases are underrated.",
+      "summary": "Tiny local databases are underrated.",
+      "topic_tags": [
+        "miscellaneous"
+      ],
+      "people_mentioned": [],
+      "organizations_mentioned": [],
+      "places_mentioned": [],
+      "why_saved_guess": "Likely saved for miscellaneous reference.",
+      "reading_priority": "medium",
+      "content_type": "image",
+      "author_category": "",
+      "archived_snapshot_path": ""
+    },
+    {
+      "bookmark_id": "",
+      "tweet_id": "1000000000000000003",
+      "status_id": "1000000000000000003",
+      "canonical_url": "https://x.com/research_notes/status/1000000000000000003",
+      "author_display_name": "Research Notes",
+      "author_handle": "research_notes",
+      "author_profile_url": "https://x.com/research_notes",
+      "tweet_text": "When exporting bookmarks, keep user edits in a separate overrides file. That way a new capture can refresh the archive without wiping hand-added tags.",
+      "tweet_created_at": "2026-05-16T07:38:00+00:00",
+      "bookmark_collected_at": "2026-05-17T15:12:00+00:00",
+      "bookmark_source": "sample_data",
+      "media_type": "none",
+      "media_items": [],
+      "outbound_urls": [
+        "https://example.com/notes"
+      ],
+      "quoted_tweet_url": "https://x.com/example_builder/status/1000000000000000001",
+      "quoted_tweet_text": "A practical checklist for turning a personal browser workflow into a local-first archive.",
+      "quoted_author_handle": "example_builder",
+      "quoted_author_display_name": "Example Builder",
+      "reply_to_url": "",
+      "is_thread_candidate": true,
+      "language": "en",
+      "raw_json_path": "data/raw/sample_bookmarks.json",
+      "raw_html_path": "",
+      "extraction_confidence": "high",
+      "extraction_notes": "Synthetic sample record included for demo purposes.",
+      "availability": "sample",
+      "raw_ref": "data/raw/sample_bookmarks.json",
+      "raw_refs": [
+        "data/raw/sample_bookmarks.json"
+      ],
+      "created_at": "2026-05-31T15:59:22.419086+00:00",
+      "updated_at": "2026-05-31T15:59:22.608451+00:00",
+      "short_summary": "When exporting bookmarks, keep user edits in a separate overrides file. Includes outbound link.",
+      "summary": "When exporting bookmarks, keep user edits in a separate overrides file. Includes outbound link.",
+      "topic_tags": [
+        "miscellaneous"
+      ],
+      "people_mentioned": [],
+      "organizations_mentioned": [],
+      "places_mentioned": [],
+      "why_saved_guess": "Likely saved for miscellaneous reference.",
+      "reading_priority": "high",
+      "content_type": "thread",
+      "author_category": "",
+      "archived_snapshot_path": ""
+    }
+  ]
+}

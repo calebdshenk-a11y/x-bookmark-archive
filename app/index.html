@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>X Bookmark Archive</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="styles.css?v=20260531-public-template" />
+  </head>
+  <body>
+    <main class="shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-mark">X</div>
+          <div>
+            <h1>Bookmarks</h1>
+            <p id="datasetMeta">Loading local data...</p>
+          </div>
+        </div>
+
+        <label class="search">
+          <span>Search</span>
+          <input id="searchInput" type="search" placeholder="Text, author, tag, URL" autocomplete="off" />
+        </label>
+
+        <div class="filter-stack">
+          <label>
+            Tag
+            <select id="tagFilter"></select>
+          </label>
+          <label>
+            Content
+            <select id="contentFilter"></select>
+          </label>
+          <label>
+            Author
+            <select id="authorFilter"></select>
+          </label>
+          <label>
+            Media
+            <select id="mediaFilter"></select>
+          </label>
+          <label>
+            Availability
+            <select id="availabilityFilter"></select>
+          </label>
+          <label>
+            Priority
+            <select id="priorityFilter"></select>
+          </label>
+          <label>
+            From
+            <input id="fromDate" type="date" />
+          </label>
+          <label>
+            To
+            <input id="toDate" type="date" />
+          </label>
+          <label>
+            Sort
+            <select id="sortSelect">
+              <option value="newest">Newest tweet first</option>
+              <option value="oldest">Oldest tweet first</option>
+              <option value="author">Author</option>
+              <option value="collected">Recently collected</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="actions">
+          <button id="randomButton" type="button">Random bookmark</button>
+          <button id="resetButton" type="button">Reset filters</button>
+        </div>
+
+        <div class="sync-panel">
+          <p id="syncStatus">Snapshot mode: loading status...</p>
+          <div class="actions">
+            <button id="reloadButton" type="button" title="Reload app/bookmarks.json, falling back to app/bookmarks.sample.json. This does not contact X.">Reload visible data</button>
+            <button id="rebuildButton" type="button" title="Reprocess your ignored raw captures, tag edits, and local hidden records. This does not contact X.">Rebuild local DB</button>
+          </div>
+        </div>
+
+        <nav class="exports" aria-label="Exports">
+          <a href="../data/exports/bookmarks.csv">CSV</a>
+          <a href="../data/exports/bookmarks.json">JSON</a>
+          <a href="../data/exports/reading-list.md">Markdown</a>
+          <a href="../data/exports/urls.txt">URLs</a>
+          <a href="../data/exports/bookmarks.opml">OPML</a>
+        </nav>
+      </aside>
+
+      <section class="content">
+        <header class="topbar">
+          <div>
+            <p class="eyeline">Local X bookmark archive</p>
+            <h2 id="resultCount">0 bookmarks</h2>
+          </div>
+          <div class="tabs" role="tablist">
+            <button class="tab active" data-view="bookmarks" type="button">Bookmarks</button>
+            <button class="tab" data-view="authors" type="button">Authors</button>
+            <button class="tab" data-view="tags" type="button">Tags</button>
+          </div>
+        </header>
+
+        <section id="bookmarksView" class="view active">
+          <div id="bookmarkList" class="bookmark-list"></div>
+          <button id="loadMoreButton" class="load-more" type="button">Load more</button>
+        </section>
+
+        <section id="authorsView" class="view">
+          <div id="authorIndex" class="index-grid"></div>
+        </section>
+
+        <section id="tagsView" class="view">
+          <div id="tagIndex" class="index-grid"></div>
+        </section>
+      </section>
+
+      <aside class="detail" id="detailPanel">
+        <div class="empty-detail">
+          <h2>Select a bookmark</h2>
+          <p>Details, links, tags, and raw extraction notes appear here.</p>
+        </div>
+      </aside>
+    </main>
+
+    <script src="app.js?v=20260531-public-template"></script>
+  </body>
+</html>
